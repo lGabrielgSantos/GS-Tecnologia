@@ -270,7 +270,13 @@ nav .icon-close {
   /*aparecer maozinha*/
 }
 
-nav.show div.icon-close {
+button.toggle {
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+nav.show .icon-close {
   visibility: visible;
   opacity: 1;
   top: 1.5rem;
