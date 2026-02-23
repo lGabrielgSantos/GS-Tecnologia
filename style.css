@@ -263,14 +263,23 @@ nav .icon-close {
   transition: 0.2s;
 }
 
-.toggle {
+button.toggle {
   color: var(--base-color);
   font-size: 1.5rem;
   cursor: pointer;
   /*aparecer maozinha*/
+  background: transparent;
+  border: none;
+  padding: 0;
 }
 
-nav.show div.icon-close {
+button.toggle:focus-visible {
+  outline: 2px solid var(--base-color);
+  border-radius: 4px;
+  outline-offset: 2px;
+}
+
+nav.show .icon-close {
   visibility: visible;
   opacity: 1;
   top: 1.5rem;
