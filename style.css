@@ -267,10 +267,19 @@ nav .icon-close {
   color: var(--base-color);
   font-size: 1.5rem;
   cursor: pointer;
+  background: transparent;
+  border: none;
+  padding: 0;
   /*aparecer maozinha*/
 }
 
-nav.show div.icon-close {
+.toggle:focus-visible {
+  outline: 2px solid var(--base-color);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+nav.show .icon-close {
   visibility: visible;
   opacity: 1;
   top: 1.5rem;
