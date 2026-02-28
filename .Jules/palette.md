@@ -1,0 +1,3 @@
+## 2024-02-28 - Refactoring mobile menu toggle to semantic HTML
+**Learning:** Legacy div elements used as buttons do not receive keyboard focus by default. Changing to `<button>` elements requires not just adding `aria-label`s but also explicitly handling browser default button styles (like resetting background/border and adding `:focus-visible` states) to prevent visual regressions while improving accessibility. Also, CSS selectors targeting specific tags (like `nav.show div.icon-close`) must be carefully updated when refactoring tags.
+**Action:** When replacing non-semantic elements with semantic `<button>`s, always check and reset default button styling in CSS and verify if any element-specific CSS selectors need updating to prevent broken layouts.
