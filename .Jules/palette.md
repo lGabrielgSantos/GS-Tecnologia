@@ -1,0 +1,3 @@
+## 2024-05-24 - Semantic HTML and Accessibility for Icon-only Elements
+**Learning:** Interactive icon-only elements in this application (like the mobile menu toggles) were implemented using generic `<div>` elements without any ARIA labels or keyboard focus indicators, making them completely inaccessible to screen readers and keyboard users. Additionally, because the header is duplicated across multiple static HTML files, changes must be synchronized manually.
+**Action:** When finding icon-only interactive elements, ensure they are refactored to use semantic `<button>` or `<a>` tags, have appropriate `aria-label` attributes, and include `:focus-visible` CSS rules. Always check for duplicated code blocks across `index.html` and `contato.html` to ensure consistency.
