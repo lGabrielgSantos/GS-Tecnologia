@@ -1,0 +1,3 @@
+## 2025-03-06 - Replacing div toggles with semantic buttons
+**Learning:** When replacing interactive `<div>` elements that function as buttons with actual semantic `<button>` tags, it is crucial to manually reset browser default styles (like `background`, `border`, and `padding`) to preserve the existing design while gaining accessibility benefits (like built-in keyboard focusability, screen reader role, and space/enter key support).
+**Action:** Always include a CSS reset rule (`background: none; border: none; padding: 0;`) on the shared component class (e.g., `.toggle`) when upgrading custom pseudo-buttons to native `<button>` tags.
