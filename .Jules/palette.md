@@ -1,0 +1,3 @@
+## 2024-05-24 - Mobile Menu Toggle Refactor
+**Learning:** Legacy `<div>` elements used as buttons for mobile menus are completely ignored by keyboard navigation (missing from tab order) and screen readers (no semantics or aria-labels), creating a significant accessibility barrier.
+**Action:** Always refactor interactive `<div>` and `<a>` (with empty hrefs) elements to semantic `<button>` tags. Explicitly add `aria-label`s for icon-only buttons, and reset browser default styles (`background`, `border`, `padding`) while adding `:focus-visible` to ensure both visual consistency and keyboard accessibility.
