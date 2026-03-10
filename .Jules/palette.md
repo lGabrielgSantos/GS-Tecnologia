@@ -1,0 +1,3 @@
+## 2024-05-24 - Semantic Button Refactoring
+**Learning:** Legacy `div` elements used as buttons (`.toggle`) lack keyboard focus and semantic meaning for screen readers. Replacing them with `<button>` elements provides built-in focusability and semantics.
+**Action:** When replacing `div` elements with `button` tags, explicitly reset `background`, `border`, and `padding` in CSS to maintain visual consistency. Additionally, add `aria-label`s for screen reader context and ensure a clear `:focus-visible` state is implemented for keyboard navigation.
