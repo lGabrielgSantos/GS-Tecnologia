@@ -1,0 +1,3 @@
+## 2025-03-11 - Mobile Menu Toggle Accessibility Refactor
+**Learning:** Refactoring structural div elements to semantic buttons (`<button>`) requires explicitly resetting user-agent styles (`background: transparent`, `border: none`, `padding: 0`) so they match the original div design. For the `focus-visible` ring on icon buttons, utilizing an `outline-offset` keeps the focus ring clear of the icon itself.
+**Action:** When converting divs into buttons, always inject a reset for background/border/padding into the component's CSS selector, and pair it with an explicit `:focus-visible` rule. Use an outline offset to maintain visual separation from the icon.
