@@ -1,0 +1,3 @@
+## 2024-03-13 - Focus-Visible on Icon Buttons
+**Learning:** Refactoring legacy `<div>` icons to semantic `<button>` tags requires explicitly clearing default button background, border, and padding in CSS to maintain the original look, while simultaneously adding `:focus-visible` styles with `outline-offset` to ensure the focus ring doesn't overlap the icon.
+**Action:** When replacing non-interactive elements with semantic buttons, always reset default button styles and test both the unfocused state (to ensure visual consistency) and the focused state (to ensure accessibility indicators are clear).
