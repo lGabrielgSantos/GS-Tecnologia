@@ -1,0 +1,3 @@
+## 2024-05-18 - Refactoring div buttons to semantic buttons
+**Learning:** When refactoring legacy `<div>` elements serving as interactive toggles into semantic `<button>` tags, their default browser styling (background, border, padding) often breaks the layout. Furthermore, relying on `:focus` alone might mistakenly show focus rings on click; `:focus-visible` is preferable but must be triggered via keyboard navigation (like `Tab`) during automated visual verification.
+**Action:** Always explicitly reset button styles (`background: transparent; border: none; padding: 0;`) when refactoring from divs to buttons. During Playwright verification, use `page.keyboard.press('Tab')` instead of `locator.focus()` to accurately capture `:focus-visible` states.
