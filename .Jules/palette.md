@@ -1,0 +1,3 @@
+## 2024-03-20 - Refactoring Div to Button for Icon Toggles
+**Learning:** Refactoring `<div class="icon">` elements to `<button>` elements for interactivity requires explicit CSS resets (`background: none; border: none; padding: 0;`) to override user-agent default button styles while retaining visual consistency of the font icon. Also, custom focus styling must be implemented to ensure keyboard navigability.
+**Action:** When converting non-semantic toggle elements to buttons, proactively add structural CSS resets for the button elements and include explicit `:focus-visible` styling with offsets so focus rings remain distinct from the icons.
