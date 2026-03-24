@@ -1,0 +1,3 @@
+## 2024-05-17 - Copied Bootstrap boilerplate form elements
+**Learning:** Copied Bootstrap boilerplate often contains redundant/invalid `aria-describedby` references and mismatched `for` attributes on `<label>` elements which breaks accessibility.
+**Action:** Always verify `for` attributes exactly match corresponding input `id`s, and remove dangling or invalid `aria-` references to maintain accessibility when copying form examples.
