@@ -1,0 +1,3 @@
+## 2024-03-27 - Resetting Default Styles for Semantic Button Replacements
+**Learning:** When refactoring interactive `div` elements to semantic `button` tags for accessibility, buttons introduce default browser styling (background, border, padding). This default styling can disrupt existing visual layouts if not properly neutralized.
+**Action:** When converting `div` to `button`, always apply a CSS reset specifically for that element (e.g., `background: none; border: none; padding: 0; appearance: none; -webkit-appearance: none;`) to maintain visual consistency while improving semantic structure.
