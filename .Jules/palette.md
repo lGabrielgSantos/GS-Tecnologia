@@ -1,0 +1,3 @@
+## 2024-05-18 - Mobile Menu Toggle Refactor
+**Learning:** Transitioning generic `<div>` mobile menu toggles to semantic `<button>` tags requires explicitly removing default button appearances (e.g. `appearance: none;`, `background`, `border`, `padding`) to preserve the original visual design, and adding `focus-visible` styling is essential to make the new interactive element accessible for keyboard navigation.
+**Action:** Always include a CSS reset for `appearance`, `background`, `border`, and `padding` along with a `:focus-visible` outline with offset when refactoring icon-only `<div>` triggers into `<button>` elements to maintain design fidelity while enhancing accessibility.
