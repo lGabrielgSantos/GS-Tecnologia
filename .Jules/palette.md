@@ -1,0 +1,3 @@
+## 2024-05-24 - Fix copied Bootstrap form labels and aria-describedby
+**Learning:** Bootstrap boilerplate often includes hardcoded `for="exampleInputEmail1"` and `aria-describedby="emailHelp"` that get copy-pasted across multiple form fields without being updated to match the actual input IDs, breaking accessibility and screen reader associations.
+**Action:** Always verify that `<label for="...">` exactly matches its corresponding input's `id` and remove any dangling `aria-describedby` attributes that don't point to existing helper elements.
