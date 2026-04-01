@@ -1,0 +1,3 @@
+## 2026-04-01 - Form Label Accessibility and Mobile Keyboards
+**Learning:** Copied Bootstrap boilerplate in forms often leads to mismatched `for` attributes on `<label>` elements, incorrect `type="text"` values for emails, and dangling `aria-describedby` references which harm accessibility and mobile UX.
+**Action:** Verify that `<label for>` values explicitly match the corresponding `<input id>` values, ensure input types match their intended data (e.g., changing `type="text"` to `type="email"`), and remove dangling or invalid `aria-` references to maintain accessibility when refactoring forms for micro-UX improvements.
