@@ -1,0 +1,3 @@
+## 2024-04-04 - Fixed Copy-Pasted Bootstrap Form Boilerplate
+**Learning:** Found multiple inputs sharing the same `id` from copy-pasted Bootstrap boilerplate (`exampleInputEmail1`) and using dangling `aria-describedby="emailHelp"` without a corresponding help text element, leading to broken screen reader accessibility. Also, standard text inputs were used for emails instead of `type="email"`, missing out on native validation and mobile keyboard optimization.
+**Action:** Always verify that `<label>` `for` attributes match unique input `id`s and that ARIA references actually exist in the DOM when refactoring forms. Update input types to match data expected to enhance mobile UX.
