@@ -1,0 +1,3 @@
+## 2024-04-06 - Bootstrap Boilerplate Form Accessibility
+**Learning:** Copied Bootstrap form boilerplates often include redundant or broken attributes (like dangling `aria-describedby` or mismatched `for`/`id` combinations) that confuse screen readers. Additionally, generic `type="text"` inputs fail to trigger specialized mobile keyboards (like the @ symbol layout for emails).
+**Action:** Always verify that `for` attributes exactly match their corresponding input `id`s, remove any `aria-` attributes that point to nonexistent elements, and ensure input types correctly reflect their expected data format to optimize mobile typing.
