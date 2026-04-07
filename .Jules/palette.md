@@ -1,0 +1,3 @@
+## 2024-05-24 - Cleaning up copied Bootstrap boilerplate in forms
+**Learning:** Forms often contain copied Bootstrap code with invalid or mismatched `for` attributes on labels (e.g., pointing to `exampleInputEmail1` multiple times) and dangling `aria-describedby` attributes referencing non-existent helper text. This breaks screen reader associations and reduces usability by preventing click-to-focus on labels.
+**Action:** Always check form labels to ensure their `for` attribute exactly matches the `id` of the corresponding input field. Also, verify that inputs have correct semantic `type`s (like `type="email"`) to trigger appropriate mobile keyboards, and remove any `aria-` attributes that reference elements that don't exist.
