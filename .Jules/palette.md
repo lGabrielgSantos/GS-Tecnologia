@@ -1,0 +1,3 @@
+## 2025-01-28 - Bootstrap Boilerplate Form Issues
+**Learning:** When encountering generic boilerplate forms (like Bootstrap examples), inputs and their corresponding labels often fail to align due to hardcoded, unedited `for` attributes (e.g., everything mapped to `exampleInputEmail1`) and leftover `aria-describedby` references for help texts that don't exist. This completely breaks screen reader functionality and click-to-focus capabilities for the inputs.
+**Action:** When inspecting forms, specifically verify that the `<label for="x">` attribute exactly matches the corresponding `<input id="x">`, ensure the input `type` corresponds to the expected data (e.g., `type="email"` for email fields), and eliminate dangling `aria-` references.
