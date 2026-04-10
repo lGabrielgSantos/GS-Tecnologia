@@ -1,0 +1,3 @@
+## 2024-11-20 - Copied Bootstrap Boilerplate Form Issues
+**Learning:** Copied Bootstrap form boilerplate often includes mismatched `for` attributes on `<label>` elements and dangling `aria-describedby` references (like `emailHelp`) that cause accessibility issues.
+**Action:** When adding or modifying forms, always ensure `for` attributes on `<label>` elements exactly match the corresponding input `id`s, and remove dangling or invalid `aria-` references to maintain accessibility. Also ensure correct input types (like `email`) are used for proper mobile keyboard rendering.
