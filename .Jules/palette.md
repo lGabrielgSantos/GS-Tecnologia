@@ -1,0 +1,3 @@
+## 2024-11-20 - [Bootstrap Form Boilerplate Accessibility Fixes]
+**Learning:** Copied Bootstrap boilerplate often contains broken or dangling `for` and `aria-describedby` attributes (e.g., all labels pointing to `exampleInputEmail1` and missing `emailHelp` elements). This breaks screen reader associations and field context.
+**Action:** Always verify that `for` attributes on labels exactly match the corresponding input `id`s, and strip any invalid `aria-` references to maintain accessibility. Also ensure input types match their intended data (e.g. `type="email"` instead of `text`) to trigger correct mobile keyboards.
