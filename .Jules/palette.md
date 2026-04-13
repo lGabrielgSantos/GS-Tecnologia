@@ -1,0 +1,3 @@
+## 2026-04-13 - Form Accessibility and Bootstrap Boilerplate
+**Learning:** When adding or modifying forms, especially those copied from Bootstrap boilerplate, it is common to find mismatched `for` attributes on `<label>` elements and dangling or invalid `aria-describedby` references (like `emailHelp`). These issues cause the form to be inaccessible.
+**Action:** Always ensure `for` attributes on `<label>` elements exactly match the corresponding input `id`s, remove dangling or invalid `aria-` references, and ensure input types match their intended data (e.g., changing `type="text"` to `type="email"`) to trigger the correct mobile keyboards and provide basic front-end validation.
