@@ -1,0 +1,3 @@
+## 2024-10-26 - Form Accessibility Issues with Copied Boilerplate
+**Learning:** Copying generic Bootstrap form boilerplate often results in accessibility and UX regressions, such as unmatched `for` attributes on labels, dangling `aria-describedby` references, and suboptimal input types for text-heavy fields (e.g., using `type="text"` instead of `<textarea>`).
+**Action:** Always verify that `for` attributes match the corresponding input `id`s, remove invalid or dangling `aria-*` attributes, and use semantic form elements (like `<textarea>` and `type="email"`) to improve accessibility and trigger the correct mobile keyboards.
