@@ -1,0 +1,3 @@
+## 2024-05-18 - Bootstrap Form Accessibility Fixes
+**Learning:** Copying Bootstrap form boilerplate often introduces accessibility issues if `for` attributes on `<label>` elements are left as defaults (like "exampleInputEmail1") instead of matching the actual input `id`s. Also, boilerplate might include `aria-describedby` attributes referencing non-existent IDs. Additionally, single-line text inputs are often mistakenly used for multi-line content instead of `<textarea>`.
+**Action:** Always verify that form labels explicitly match input `id`s, clean up dangling `aria-` attributes from copied boilerplate, and ensure correct input types (like `email`) and elements (`textarea` vs `input`) are used for better mobile usability and accessibility.
