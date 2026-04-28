@@ -1,0 +1,3 @@
+## 2026-04-28 - Refactoring Legacy Interactive Divs to Buttons
+**Learning:** Legacy codebases often use `div` elements for interactive UI components (like menu toggles) which lack native keyboard accessibility and screen reader support. Simply adding `tabindex` is insufficient compared to native `<button>` semantics.
+**Action:** Always refactor interactive `div` tags to semantic `<button>` tags, ensuring you reset default browser styling (`background`, `border`, `padding`, `appearance`) and add descriptive `aria-label`s (localized appropriately, e.g., 'Abrir menu' for a pt_BR site) and `:focus-visible` styles.
