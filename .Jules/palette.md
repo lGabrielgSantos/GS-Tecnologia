@@ -1,0 +1,3 @@
+## 2024-05-15 - Fixing Copied Bootstrap Boilerplate
+**Learning:** Copied Bootstrap form boilerplate often includes incorrectly mapped `for` attributes on labels (e.g., `for="exampleInputEmail1"`) and invalid `aria-` attributes (e.g., `aria-describedby="emailHelp"`) that don't match the actual inputs. This breaks screen reader accessibility. Single-line `<input type="text">` are also often incorrectly used for multi-line content like messages.
+**Action:** When working with forms, always verify that `<label for="id">` attributes exactly match the input `id`s, remove dangling `aria-` attributes, and ensure input types match their intended data (e.g., `type="email"` for emails and `<textarea>` for multi-line text).
