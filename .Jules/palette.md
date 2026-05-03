@@ -1,0 +1,3 @@
+## 2026-05-03 - Refactoring Legacy Form Bootstrap Snippets
+**Learning:** When improving forms, developers often leave blind copy-pasted Bootstrap boilerplate (like `for="exampleInputEmail1"` or `aria-describedby="emailHelp"`) on new input fields, completely breaking screen reader association and semantic accessibility. Multi-line inputs are also commonly misimplemented as `<input type="text">`.
+**Action:** Always check that `for` attributes explicitly match their input `id`s, verify input types (e.g., `email`), remove dangling `aria` references when the help text doesn't exist, and replace single-line text inputs meant for messages with `<textarea>`.
