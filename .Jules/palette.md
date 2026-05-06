@@ -1,0 +1,3 @@
+## 2024-05-18 - Form Accessibility & Copied Boilerplate
+**Learning:** Copied UI framework (Bootstrap) boilerplate code often leads to mismatched `for` attributes on labels and dangling `aria-describedby` references that degrade screen-reader experience. Also, single-line text inputs (`type="text"`) are often mistakenly used for multi-line context (like messages) and incorrect input types are used for specific formats (like emails), reducing native browser UX on mobile.
+**Action:** When inspecting forms, rigorously check that `for` matches its input `id`, remove unresolved `aria-` tags, explicitly set correct native input types (e.g. `type="email"`), and use `<textarea>` for multiline content.
