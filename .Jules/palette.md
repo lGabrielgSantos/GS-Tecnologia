@@ -1,0 +1,3 @@
+## 2024-05-24 - Fix copied Bootstrap boilerplates in forms
+**Learning:** Forms constructed using copied Bootstrap boilerplate often contain mismatched `for` attributes on `<label>` elements and dangling `aria-describedby` references that degrade screen reader accessibility. Single-line `<input>` elements are incorrectly used for multi-line content (like messages).
+**Action:** Always ensure `for` attributes on `<label>` elements exactly match the corresponding input `id`s, remove dangling or invalid `aria-` references, and replace single-line `<input type="text">` elements used for multi-line content with `<textarea>` elements.
