@@ -1,0 +1,3 @@
+## 2024-05-10 - Form Accessibility and Copied Boilerplate
+**Learning:** Copied Bootstrap boilerplate forms often contain placeholder `for` attributes (like `exampleInputEmail1`) that do not match the actual input `id`s, breaking screen reader association. Additionally, lingering `aria-describedby` attributes point to non-existent help text IDs, and inputs meant for multi-line text (like messages) or emails incorrectly use `type="text"`.
+**Action:** When adding or modifying forms, always verify that `for` attributes on `<label>` elements exactly match the corresponding input `id`s, remove dangling `aria-` references, use semantically correct input types (e.g., `email`), and use `<textarea>` for multi-line inputs.
