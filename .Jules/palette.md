@@ -1,0 +1,3 @@
+## 2024-05-13 - Form Boilerplate Accessibility Issues
+**Learning:** Copied Bootstrap boilerplate forms often contain broken `for` and `id` references (like `for="exampleInputEmail1"`) and invalid `aria-describedby` links, causing screen readers to fail at associating labels with inputs. Additionally, multi-line inputs incorrectly using `<input type="text">` create poor mobile and desktop UX.
+**Action:** When adding or modifying forms, always ensure `for` attributes exactly match input `id`s, remove dangling `aria-` references, match input types to their data (e.g., `type="email"`), and use `<textarea>` for message fields to ensure robust accessibility and micro-UX improvements.
