@@ -1,0 +1,3 @@
+## 2024-05-15 - Mismatched Labels and Boilerplate Attributes
+**Learning:** When adding forms, copied Bootstrap boilerplate often leads to inaccessible code (e.g. `for="exampleInputEmail1"` on all labels, and dangling `aria-describedby="emailHelp"`).
+**Action:** Ensure `for` attributes on `<label>` elements exactly match the corresponding input `id`s, and remove dangling or invalid `aria-` references to maintain accessibility. Replace single-line `<input type="text">` elements used for multi-line content (e.g., messages) with `<textarea>` elements, and use appropriate input types (like `email`).
