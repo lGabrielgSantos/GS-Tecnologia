@@ -1,0 +1,3 @@
+## 2024-05-14 - Fix copied Bootstrap boilerplate form accessibility
+**Learning:** Copied Bootstrap boilerplate form inputs often have generic or matching `for` attributes on `<label>` elements that don't match the respective `id`s of the inputs (e.g., all `for="exampleInputEmail1"`). Additionally, using text `<input>` for multi-line inputs limits UX on mobile and screen readers, and lingering `aria-describedby` when no description exists creates confusion.
+**Action:** Always verify that `for` and `id` match correctly on forms, use `<textarea>` for messages, and remove dangling `aria-` attributes.
