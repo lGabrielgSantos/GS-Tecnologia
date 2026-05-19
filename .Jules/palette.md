@@ -1,0 +1,3 @@
+## 2024-05-18 - Copied Bootstrap Boilerplate Form Issues
+**Learning:** Copied Bootstrap form boilerplates often include redundant and invalid attributes (e.g., `for="exampleInputEmail1"`, `aria-describedby="emailHelp"`) that decouple inputs from their labels and introduce screen reader noise, breaking accessibility if not explicitly refactored for the specific form structure. Also, using `<input type="text">` for multi-line messages is a poor UX choice.
+**Action:** Always meticulously audit and clean up copied boilerplate HTML, ensuring `for` attributes match specific input `id`s, removing dangling `aria-` references, and using appropriate semantic tags (e.g., `<textarea>`, `<input type="email">`) to match the intended data and trigger correct mobile keyboards.
