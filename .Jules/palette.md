@@ -1,0 +1,3 @@
+## 2024-10-18 - Form Accessibility and UX with Bootstrap Boilerplate
+**Learning:** Boilerplate code from Bootstrap often leaves behind mismatched `for` and `id` attributes in forms (e.g. `for="exampleInputEmail1"` pointing to different `id`s) and invalid `aria-describedby` attributes, breaking accessibility. Also, using `<input type="text">` for multi-line messages provides poor UX compared to `<textarea>`.
+**Action:** When working with forms or reviewing UI improvements, explicitly check that `for` attributes strictly match input `id`s, remove invalid `aria-` references, ensure correct input types (e.g. `email`), and use `textarea` for multi-line text input.
