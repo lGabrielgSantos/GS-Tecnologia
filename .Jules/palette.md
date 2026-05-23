@@ -1,0 +1,3 @@
+## 2024-05-18 - Avoid copied Bootstrap boilerplate form issues
+**Learning:** When adding or modifying forms based on copied Bootstrap boilerplate, ensure `for` attributes on `<label>` elements exactly match the corresponding input `id`s, remove dangling or invalid `aria-` references to maintain accessibility, make sure input types match their intended data (e.g. email or multi-line messages), and explicitly add `type="button"` to buttons that trigger custom JavaScript functions via `onclick` to prevent unintended form submissions.
+**Action:** Verify form attribute pairings (`for` and `id`), remove invalid `aria-` attributes, verify the use of appropriate input types (e.g., `email`, `textarea`), and verify custom buttons have `type="button"`.
