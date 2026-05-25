@@ -1,0 +1,3 @@
+## 2024-05-18 - Bootstrap Boilerplate Form Accessibility
+**Learning:** Copied Bootstrap form boilerplates often have mismatched `for` and `id` attributes, preventing screen readers and click-to-focus interactions from functioning correctly. Additionally, inputs might have wrong types (e.g. text for email, input for textarea).
+**Action:** When adding or modifying forms, be cautious of copied Bootstrap boilerplate; ensure `for` attributes on `<label>` elements exactly match the corresponding input `id`s, use semantic input types, and explicitly add `type="button"` to buttons triggering custom JS functions.
