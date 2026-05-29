@@ -1,0 +1,3 @@
+## 2024-05-29 - Fixing Copied Bootstrap Boilerplate Forms
+**Learning:** Copied Bootstrap boilerplate often contains mismatched `for` and `id` attributes, unused `aria-describedby`, and incorrect input types (like `text` instead of `email` or `textarea`), breaking accessibility and UX. Also, unclosed tags can cause structural issues.
+**Action:** When adding or modifying forms, always ensure `for` attributes on `<label>` elements exactly match the corresponding input `id`s, remove dangling or invalid `aria-` references, and use correct input types to maintain accessibility and trigger proper mobile keyboards.
