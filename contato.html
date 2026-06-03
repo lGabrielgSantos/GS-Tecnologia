@@ -51,45 +51,35 @@
     </header>
     <section class="section" id="home">
       <div class="container">
-        <!-- <input type="text" id="toName" placeholder="Coloque seu nome" />
-        <input type="text" id="fromEmail" placeholder="Seu email" />
-        <input type="text" id="msg" placeholder="Coloque sua mensagem" />
-        
-        <form> -->
           <div class="form-group">
-            <label for="exampleInputEmail1">Seu Nome</label>
+            <label for="toName">Seu Nome</label>
             <input
               type="text"
               class="form-control"
               id="toName"
-              aria-describedby="emailHelp"
               placeholder="Seu nome"
             />
             
-            <label for="exampleInputEmail1">Seu email</label>
+            <label for="fromEmail">Seu email</label>
             <input
-              type="text"
+              type="email"
               class="form-control"
               id="fromEmail"
-              aria-describedby="emailHelp"
               placeholder="Seu email"
             />
           </div>
-          <label for="exampleInputEmail1">Sua mensagem</label>
-            <input
-              type="text"
+          <div class="form-group mt-3">
+            <label for="msg">Sua mensagem</label>
+            <textarea
               class="form-control"
               id="msg"
-              aria-describedby="emailHelp"
               placeholder="Sua mensagem"
-            /><br />
-            
+              rows="4"
+            ></textarea><br />
           </div>
-          <div class="container">
-            <button class="button" onclick="sendMail()">Enviar</button>
+          <div class="container mt-3">
+            <button type="button" class="button" onclick="sendMail()">Enviar</button>
           </div>
-          
-        </form>
         
       </div>
     </section>
