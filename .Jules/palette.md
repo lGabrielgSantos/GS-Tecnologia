@@ -1,0 +1,3 @@
+## 2026-06-04 - Form Input Labels and Attributes Matching
+**Learning:** Copied Bootstrap boilerplate forms often have mismatched `for` attributes on `<label>` elements compared to input `id`s, as well as dangling or invalid `aria-describedby` references. Single-line text inputs are often misused for multiline message areas.
+**Action:** When adding or modifying forms, ensure `for` attributes exactly match the corresponding input `id`s, remove dangling `aria-` references, update input types correctly (like `email`), use `<textarea>` for multiline content, and explicitly add `type="button"` to buttons triggering custom JS functions via `onclick` to prevent implicit form submissions.
