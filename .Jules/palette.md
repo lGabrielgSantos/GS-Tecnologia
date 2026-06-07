@@ -1,0 +1,3 @@
+## 2024-05-24 - HTML Form Refactoring and Validation Attributes
+**Learning:** Copying Bootstrap form boilerplate can result in orphaned or invalid attributes (like `aria-describedby` pointing to non-existent elements) and mismatched label `for`/input `id` pairs, significantly degrading accessibility. Additionally, replacing single-line inputs with textareas for multi-line inputs improves UX but must retain consistent classes for styling.
+**Action:** When refactoring forms, systematically verify that every `<label for>` strictly matches its input `<id>`, prune dangling ARIA attributes, ensure `<button>`s not meant to trigger submission explicitly state `type="button"`, and apply `type="email"` for proper input validation and mobile keyboards.
