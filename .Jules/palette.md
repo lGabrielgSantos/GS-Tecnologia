@@ -1,0 +1,3 @@
+## 2026-06-09 - Form Accessibility and Micro-UX
+**Learning:** Copied Bootstrap boilerplate often contains mismatched `for` attributes on labels and dangling `aria-describedby` references. Additionally, multi-line content like messages is often poorly served by single-line text inputs.
+**Action:** When refactoring forms, systematically ensure label `for` attributes strictly match input `id`s, remove invalid `aria-` references, change appropriate input types (e.g. `email`), convert message fields to `<textarea>`, and add `type="button"` to JavaScript-triggered buttons to prevent unintended form submissions.
