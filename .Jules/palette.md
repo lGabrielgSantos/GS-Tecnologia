@@ -1,0 +1,3 @@
+## 2024-05-18 - Form Boilerplate Accessibility Issues
+**Learning:** When copying Bootstrap form boilerplate, it is common to forget to update `for` attributes on `<label>` elements to match their corresponding input `id`s, and to leave dangling or invalid `aria-` references (like `aria-describedby="emailHelp"`). Additionally, multi-line content (like a message) often uses single-line `<input type="text">` instead of `<textarea>`.
+**Action:** Always verify that `<label for="...">` strictly equals the input `id`, remove invalid `aria-` references, and ensure input types match their intended data (e.g., using `type="email"` for emails and `<textarea>` for messages).
