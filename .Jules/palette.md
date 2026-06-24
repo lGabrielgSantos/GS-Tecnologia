@@ -1,0 +1,3 @@
+## 2024-05-17 - Improve Accessibility on Contato Form
+**Learning:** Found a contact form in `contato.html` that uses `<input type="text">` for email and message. It also has incorrect `for` attributes on labels (copied Bootstrap boilerplate without updating them to match IDs) and dangling `aria-describedby` references.
+**Action:** Replace `type="text"` with `type="email"` for the email field. Replace `<input>` with `<textarea>` for the message field so users can easily type multiline messages. Update `for` attributes on labels to correctly match input `id`s for screen readers. Remove invalid `aria-describedby` attributes. Also added `type="button"` to the submit button.
