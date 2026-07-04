@@ -1,0 +1,3 @@
+## 2024-05-18 - Form Label and Input Accessibility
+**Learning:** Found multiple form inputs sharing the same generic 'for' attribute ('exampleInputEmail1') that didn't match their IDs ('toName', 'fromEmail', 'msg'), causing screen readers to misassociate labels. Additionally, found single-line text inputs used for multi-line messages, and lack of proper email input types.
+**Action:** Always verify that 'for' attributes perfectly match their corresponding input 'id's. Use appropriate semantic inputs ('type="email"' for emails, '<textarea>' for messages) to enable mobile keyboard support and basic validation.
