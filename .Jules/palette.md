@@ -1,0 +1,3 @@
+## 2024-07-05 - Contact Form Accessibility Improvements
+**Learning:** The contact form's labels were improperly linked to the inputs by using a generic `for="exampleInputEmail1"`, breaking screen reader associations. Additionally, the email input used `type="text"`, hindering mobile keyboards, and the message field was an `input` instead of a `textarea`, harming multi-line inputs. The form's submit button lacked `type="button"`, causing potential unintended implicit submissions.
+**Action:** Ensure that input IDs strictly match their corresponding label `for` attributes, apply appropriate input types (e.g., `email`, `textarea`), and add `type="button"` to buttons executing custom `onclick` handlers in future form designs.
