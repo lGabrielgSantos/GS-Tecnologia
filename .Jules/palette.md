@@ -1,0 +1,3 @@
+## 2024-07-07 - Form Accessibility and Types
+**Learning:** Contact forms in this repository repeat generic 'for' attributes (like 'exampleInputEmail1') across multiple labels, breaking screen reader association and click-to-focus functionality. Additionally, multi-line inputs incorrectly use single-line text fields, and email fields lack the correct 'email' type, missing out on mobile keyboard optimization.
+**Action:** Always ensure label 'for' attributes strictly match their corresponding input 'id's, use <textarea> for messages, and set the correct input types to trigger optimal mobile keyboards and front-end validation.
